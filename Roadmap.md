@@ -3,4 +3,4 @@ Here are the features that will be shipped in future releases of simple-keyboard
 * Adding text from the cursor position (Currently input is appended only).
 * Adding ability to add a custom class per single button or group of buttons (Could help in responsive/media query use-cases).
 
-There is no guaranteed delivery date for these features. Any PR integrating these features will be on fast-track for adoption!
+There is no guaranteed delivery date for these features. Any PR integrating these will be on fast-track for adoption!
