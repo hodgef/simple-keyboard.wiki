@@ -1,6 +1,9 @@
 Here are the features that will be shipped in future releases of simple-keyboard.
 
-## To Do:
+## In progress:
+* Multi-language layout support.
+
+## Backlog:
 * Show a preview of the character accessible through shift. Eg: [a A], where the shifted character would have a lighter opacity.
 * Adding text from the cursor position (Currently input is appended only).
 * Built-in physical keyboard support (Configurable through a prop).
