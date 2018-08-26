@@ -1,9 +1,9 @@
 Here are the features that will be shipped in future releases of simple-keyboard.
 
 ## Backlog:
+* Built-in physical keyboard support (Added as use-case in docs using hotkeys-js).
 * Show a preview of the character accessible through shift. Eg: [a A], where the shifted character would have a lighter opacity.
 * Adding text from the cursor position (Currently input is appended only).
-* Built-in physical keyboard support (Configurable through a prop).
 * See preview of keys pressed on physical keyboard also on simple-keyboard (tooltip-like directly on top of pressed key).
 
 ## Done:
