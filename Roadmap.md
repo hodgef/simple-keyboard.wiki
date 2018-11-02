@@ -6,10 +6,10 @@ Here are the features that will be shipped in future releases of simple-keyboard
 * Empty - [Please suggest new Enhancements on the issues tab](https://github.com/hodgef/simple-keyboard/issues)
 
 ## Done:
-* Swipe keyboard add-on. **(Available as of 2.7.0)**
-* Press and hold heys **(Available as of 2.7.0)**
-* Autocorrect option **(Available as of 2.7.0)**
-* Adding plugin/module compatibility **(Available as of 2.7.0)**
+* Swipe keyboard add-on. **(Available as of [2.7.0](https://github.com/hodgef/simple-keyboard/releases/tag/2.7.6))**
+* Press and hold heys **(Available as of [2.7.0](https://github.com/hodgef/simple-keyboard/releases/tag/2.7.6))**
+* Autocorrect option **(Available as of [2.7.0](https://github.com/hodgef/simple-keyboard/releases/tag/2.7.6))**
+* Adding plugin/module compatibility **(Available as of [2.7.0](https://github.com/hodgef/simple-keyboard/releases/tag/2.7.6))**
 * Adding text from the cursor position. **(Available as of 2.5.0)**
 * Built-in physical keyboard support (Preferably inbuilt without any extra dependency). **(Available as of 2.4.0)**
 * Multi-language layout support. **(Available with [simple-keyboard-layouts](https://github.com/hodgef/simple-keyboard-layouts) add-on)**
