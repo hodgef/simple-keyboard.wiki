@@ -1,7 +1,5 @@
 <img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-avatar-r.png" align="right" width="100" />
 
-# Wiki
-
 * [Getting Started](https://franciscohodge.com/projects/simple-keyboard/getting-started/)
 * [Documentation](https://franciscohodge.com/projects/simple-keyboard/documentation/)
 * [Use Cases](https://franciscohodge.com/projects/simple-keyboard/qa-use-cases/)
