@@ -3,5 +3,5 @@
 * [Getting Started](https://franciscohodge.com/projects/simple-keyboard/getting-started/)
 * [Documentation](https://franciscohodge.com/projects/simple-keyboard/documentation/)
 * [Use Cases](https://franciscohodge.com/projects/simple-keyboard/qa-use-cases/)
-* [Modules](https://franciscohodge.com/projects/simple-keyboard/modules/)
+* [Modules / Plugins](https://franciscohodge.com/projects/simple-keyboard/modules/)
 * [Roadmap](https://github.com/hodgef/simple-keyboard/wiki/Roadmap)
