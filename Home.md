@@ -1,8 +1,9 @@
-<img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-banner3x.png" />
+<img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-avatar-r.png" align="right" width="100" />
 
-# 
-**Welcome to the simple-keyboard wiki!**
+# Wiki
 
-Not much to see just yet, but make sure to see the Roadmap in the right sidebar for future features.
-
-As always, you can suggest new features or change requests in the issues section.
+* [Getting Started](https://franciscohodge.com/projects/simple-keyboard/getting-started/)
+* [Documentation](https://franciscohodge.com/projects/simple-keyboard/documentation/)
+* [Use Cases](https://franciscohodge.com/projects/simple-keyboard/qa-use-cases/)
+* [Modules](https://franciscohodge.com/projects/simple-keyboard/modules/)
+* [Roadmap](https://github.com/hodgef/simple-keyboard/wiki/Roadmap)
