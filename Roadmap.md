@@ -1,5 +1,14 @@
 <img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-banner3x.png" />
 
+<div align="center">
+
+|  |  | | |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+</div>
+
 Here are the features that will be shipped in future releases of simple-keyboard.
 
 ## Backlog:
