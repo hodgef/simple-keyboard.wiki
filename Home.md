@@ -1,4 +1,3 @@
-
 ## Resources
 <img src="https://github.com/hodgef/simple-keyboard/assets/25509135/dea31e13-ef0a-46cf-b22c-083e83fde434" align="right" width="150" />
 
@@ -19,5 +18,5 @@ In there you can add breakpoints and check out the Call Stack (to see what calle
 
 **Optional:** If you want to fix a React-only issue you can run this command to use a local simple-keyboard in your react-simple-keyboard installation: 
 ```
-install C:\path-to-simple-keyboard
+npm install C:\path-to-simple-keyboard
 ```
