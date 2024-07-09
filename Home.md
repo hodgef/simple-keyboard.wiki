@@ -11,6 +11,7 @@
 ## Debugging simple-keyboard
 
 Here's how you can debug simple-keyboard locally:
+
 https://github.com/hodgef/simple-keyboard#to-run-demo-on-your-own-computer
 
 In there you can add breakpoints and check out the Call Stack (to see what called what).
