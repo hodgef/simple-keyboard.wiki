@@ -1,4 +1,4 @@
-## Resources
+## Docs
 <img src="https://github.com/hodgef/simple-keyboard/assets/25509135/dea31e13-ef0a-46cf-b22c-083e83fde434" align="right" width="150" />
 
 * [Getting Started](https://franciscohodge.com/projects/simple-keyboard/getting-started/)
