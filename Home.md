@@ -6,6 +6,7 @@
 * [Use Cases](https://franciscohodge.com/projects/simple-keyboard/qa-use-cases/)
 * [Modules / Plugins](https://franciscohodge.com/projects/simple-keyboard/modules/)
 * [Roadmap](https://github.com/hodgef/simple-keyboard/wiki/Roadmap)
+* [Community Libraries & Integrations](https://github.com/hodgef/simple-keyboard/wiki/Community-Libraries-&-Integrations)
 
 ## Debugging simple-keyboard
 
