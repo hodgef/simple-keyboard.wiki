@@ -1,9 +1,8 @@
-<p>‎</p>
-<p align="center" style="vertical-align: middle;">
-<img src="https://github.com/user-attachments/assets/7e2a7a62-8101-48c5-826a-834ddeac5ed0" width="300" /><br />
+<h3>🔶 Community</h3>
+
+<p style="vertical-align: middle;">
 Explore some of the community libraries & integrations for simple-keyboard.
 </p>
-<p>‎</p>
 
 __________
 ### [ngx-simple-keyboard-kiosk](https://github.com/e404r/ngx-simple-keyboard-kiosk)
